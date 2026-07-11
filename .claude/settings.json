@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(php --version)",
+      "Read(//c/xampp/mysql/bin/**)",
+      "WebFetch(domain:smartschs.com)",
+      "Bash(grep -ioE 'warning[^<]{0,80}|headers already[^<]{0,80}|failed[^<]{0,80}' /tmp/r.html)",
+      "Bash(php -l includes/cms.php)",
+      "Bash(\"c:/xampp/mysql/bin/mysql.exe\" -u root new_website_data -N -e \"SELECT CONCAT\\(post_id,' | ',title\\) FROM blog ORDER BY sort;\")"
+    ]
+  }
+}

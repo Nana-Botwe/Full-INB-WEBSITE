@@ -1,0 +1,419 @@
+{
+    "settings": {
+        "site_name": "INB SCHOOL SYSTEM",
+        "tagline": "The Premier School Management Software",
+        "logo": "logo.svg",
+        "phone": "+233 550 100 160",
+        "email": "contact@inbschool.com",
+        "address": "Greater Accra, Ghana",
+        "working_hours": "Mon – Fri, 8:00am – 5:00pm",
+        "hero_pill": "Trusted by 500+ modern schools",
+        "footer_about": "INB SCHOOL SYSTEM is an advanced cloud-based school management system and smart school portal for basic, SHS and tertiary schools. We help schools automate administration, manage students and staff, track fees, generate results and improve communication with parents and learners.",
+        "cta_heading": "Ready to run your school smarter?",
+        "cta_text": "Join schools automating their academics and administration with INB SCHOOL SYSTEM.",
+        "cta_button": "Book A Free Demo",
+        "social_whatsapp": "https://wa.me/233550100160",
+        "social_facebook": "https://facebook.com/",
+        "social_x": "https://x.com/",
+        "social_instagram": "https://instagram.com/",
+        "social_linkedin": "https://linkedin.com/",
+        "social_youtube": "https://youtube.com/",
+        "stats": [
+            {
+                "num": "500+",
+                "label": "Schools onboarded"
+            },
+            {
+                "num": "50k+",
+                "label": "Students managed"
+            },
+            {
+                "num": "99.9%",
+                "label": "Uptime"
+            }
+        ]
+    },
+    "slides": [
+        {
+            "heading": "The Premier <span>School Management</span> Software",
+            "text": "INB SCHOOL SYSTEM provides a comprehensive, all-in-one cloud school management system for basic, senior high and tertiary institutions. Manage students, fees, attendance, academic results and all school communications from a single, intelligent interface.",
+            "c1_text": "Book A Free Demo",
+            "c1_link": "demo.php",
+            "c2_text": "Watch Tutorial",
+            "c2_link": "demo.php",
+            "core": "🎒",
+            "badges": [
+                "📚",
+                "🎓",
+                "✏️",
+                "📐",
+                "🍎"
+            ]
+        },
+        {
+            "heading": "Run Your School With <span>INB School System</span>",
+            "text": "Automate admissions, fee collection, attendance tracking, results, reports and parent communication with one school management system built for modern schools.",
+            "c1_text": "Book A Free Demo",
+            "c1_link": "demo.php",
+            "c2_text": "View Features",
+            "c2_link": "features.php",
+            "core": "💻",
+            "badges": [
+                "👨‍🏫",
+                "📖",
+                "🔬",
+                "📝",
+                "🧮"
+            ]
+        },
+        {
+            "heading": "All-In-One <span>School Portal</span>",
+            "text": "Give administrators, teachers, parents and students access to the tools they need for fees, attendance, results, communication and school operations.",
+            "c1_text": "Request Demo",
+            "c1_link": "demo.php",
+            "c2_text": "Explore Features",
+            "c2_link": "features.php",
+            "core": "🌍",
+            "badges": [
+                "🎓",
+                "📚",
+                "⏰",
+                "📜",
+                "💬"
+            ]
+        },
+        {
+            "heading": "Powering <span>Smarter Schools</span>",
+            "text": "INB SCHOOL SYSTEM helps schools digitize administration, improve communication, track fees, manage attendance and deliver a better experience for staff, students and parents.",
+            "c1_text": "About Us",
+            "c1_link": "about.php",
+            "c2_text": "Contact Us",
+            "c2_link": "contact.php",
+            "core": "☁️",
+            "badges": [
+                "📚",
+                "🎓",
+                "🌐",
+                "📈",
+                "🔔"
+            ]
+        }
+    ],
+    "highlights": [
+        {
+            "icon": "🏫",
+            "title": "Complete School Management",
+            "desc": "Streamline academics, finance, attendance, communication, reports and administration in one secure platform."
+        },
+        {
+            "icon": "☁️",
+            "title": "Cloud-Based & Secure",
+            "desc": "Access your school data anywhere, on any device, with bank-grade security and daily backups."
+        },
+        {
+            "icon": "📈",
+            "title": "Performance Insights",
+            "desc": "Track student performance, fee collection and attendance trends with real-time dashboards."
+        },
+        {
+            "icon": "💬",
+            "title": "Better Communication",
+            "desc": "Keep parents, teachers and students connected with bulk SMS and email notifications."
+        },
+        {
+            "icon": "🎓",
+            "title": "Built For Every School",
+            "desc": "Perfect for basic, senior high and tertiary institutions of any size."
+        },
+        {
+            "icon": "🤝",
+            "title": "Dedicated Support",
+            "desc": "Our team supports you every step of the way — from onboarding to daily operations."
+        }
+    ],
+    "features": [
+        {
+            "icon": "💳",
+            "title": "Smart Fees & Billing",
+            "desc": "Collect and track school fees with QR scanning, receipts and live balances."
+        },
+        {
+            "icon": "✅",
+            "title": "QR Attendance Tracking",
+            "desc": "Mark student and staff attendance instantly with QR codes."
+        },
+        {
+            "icon": "📱",
+            "title": "Progressive Web App Access",
+            "desc": "Install the school portal on any device for an app-like experience."
+        },
+        {
+            "icon": "🌐",
+            "title": "Custom School Domain",
+            "desc": "Get your own branded school portal address."
+        },
+        {
+            "icon": "💼",
+            "title": "HR & Payroll Management",
+            "desc": "Manage staff records, salaries and payroll runs in one place."
+        },
+        {
+            "icon": "🧑‍🏫",
+            "title": "Online Teaching & Virtual Learning",
+            "desc": "Virtual classrooms and blended learning for teachers and students."
+        },
+        {
+            "icon": "🪪",
+            "title": "INB Smart ID",
+            "desc": "One smart ID for smarter school operations and access."
+        },
+        {
+            "icon": "📚",
+            "title": "Bookstore & Inventory",
+            "desc": "Run the school bookstore and monitor stock in real time."
+        },
+        {
+            "icon": "✉️",
+            "title": "Bulk SMS & Email Alerts",
+            "desc": "Reach parents and staff instantly with bulk notifications."
+        },
+        {
+            "icon": "🏅",
+            "title": "Awards & Certificates",
+            "desc": "Generate awards and certificates for outstanding students."
+        },
+        {
+            "icon": "📓",
+            "title": "Homework & Assignments",
+            "desc": "Assign, submit and grade homework digitally."
+        },
+        {
+            "icon": "🛏️",
+            "title": "Hostel & Boarding",
+            "desc": "Allocate hostels and manage boarding operations."
+        },
+        {
+            "icon": "📖",
+            "title": "Library Management",
+            "desc": "Track books, lending and returns effortlessly."
+        },
+        {
+            "icon": "📝",
+            "title": "Flexible Exam & Grading",
+            "desc": "Configure exams and grading systems to fit your school."
+        },
+        {
+            "icon": "🚌",
+            "title": "Transport & Route Management",
+            "desc": "Manage school transport, routes and pickups."
+        },
+        {
+            "icon": "🗒️",
+            "title": "Digital Lesson Notes",
+            "desc": "Create, store and share lesson notes digitally."
+        },
+        {
+            "icon": "🤖",
+            "title": "Artificial Intelligence",
+            "desc": "Smart insights and automation across your school data."
+        },
+        {
+            "icon": "📊",
+            "title": "Progress Report Card",
+            "desc": "Auto-generate report cards and transcripts each term."
+        },
+        {
+            "icon": "🎓",
+            "title": "Online Admission",
+            "desc": "Accept and process new admissions completely online."
+        },
+        {
+            "icon": "🧮",
+            "title": "Office Accounting",
+            "desc": "Manage school income, expenses and accounting records."
+        },
+        {
+            "icon": "🔐",
+            "title": "Biometric Authentication",
+            "desc": "Secure access with fingerprint and biometric login."
+        },
+        {
+            "icon": "🍽️",
+            "title": "Canteen Management",
+            "desc": "Run the school canteen with cashless payments."
+        }
+    ],
+    "pricing": [
+        {
+            "name": "Starter",
+            "description": "Essential tools to manage students, fees, attendance, results, and communication in one platform.",
+            "price": "120",
+            "population": 200,
+            "color": "orange",
+            "featured": true,
+            "badge": "Popular",
+            "unit": "PER MONTH",
+            "features": [],
+            "cta_text": "Get Started with INB",
+            "cta_link": "demo.php"
+        },
+        {
+            "name": "Growth",
+            "description": "Streamline academics, finance, communication, reports, and school operations with more powerful tools.",
+            "price": "250",
+            "population": 500,
+            "color": "teal",
+            "featured": true,
+            "badge": "Popular",
+            "unit": "PER MONTH",
+            "features": [],
+            "cta_text": "Get Started with INB",
+            "cta_link": "demo.php"
+        },
+        {
+            "name": "Campus Plus",
+            "description": "Advanced tools for automation, reporting, finance, staff, academics, and complete school-wide management.",
+            "price": "750",
+            "population": 1500,
+            "color": "purple",
+            "featured": true,
+            "badge": "Popular",
+            "unit": "PER MONTH",
+            "features": [],
+            "cta_text": "Get Started with INB",
+            "cta_link": "demo.php"
+        }
+    ],
+    "testimonials": [
+        {
+            "initials": "AB",
+            "name": "Ama Boadu",
+            "role": "Head, Unity Basic School",
+            "quote": "INB SCHOOL SYSTEM transformed how we collect fees. Parents now pay on time and we get instant receipts."
+        },
+        {
+            "initials": "KO",
+            "name": "Kofi Owusu",
+            "role": "Headmaster, Royal SHS",
+            "quote": "Report cards that used to take a week now take minutes. Teachers love the grading system."
+        },
+        {
+            "initials": "EN",
+            "name": "Esi Nkrumah",
+            "role": "Administrator, Bright Kids Academy",
+            "quote": "The parent SMS alerts keep everyone informed. Support has been excellent every step of the way."
+        }
+    ],
+    "faqs": [
+        {
+            "q": "What is INB SCHOOL SYSTEM?",
+            "a": "INB SCHOOL SYSTEM is an advanced cloud-based school management system and smart school portal for basic, senior high and tertiary schools. It automates administration, manages students and staff, tracks fees, generates results and improves communication with parents and learners."
+        },
+        {
+            "q": "Which schools can use INB SCHOOL SYSTEM?",
+            "a": "Our platform is built for basic schools, senior high schools and tertiary institutions of any size — from small private schools to large campuses."
+        },
+        {
+            "q": "Is my school data secure?",
+            "a": "Yes. We use bank-grade encryption, secure cloud hosting and automatic daily backups to keep your school data safe and always available."
+        },
+        {
+            "q": "Can parents access the system?",
+            "a": "Absolutely. Parents get their own portal to view fees, attendance, results and school notices, and receive SMS and email alerts."
+        },
+        {
+            "q": "How long does setup take?",
+            "a": "Most schools go live within a few days. Our team helps you import students, staff, classes and configure fees and grading."
+        },
+        {
+            "q": "Can I collect school fees online?",
+            "a": "Yes. INB SCHOOL SYSTEM supports QR-code fee payment, online and offline options, receipts and real-time balance tracking."
+        },
+        {
+            "q": "Is there a free plan?",
+            "a": "Yes, our Starter plan is free for up to 100 students. You can upgrade anytime as your school grows."
+        }
+    ],
+    "blog": [
+        {
+            "id": "post1",
+            "title": "School Management System for SHS: How INB Supports Senior High Schools",
+            "excerpt": "Senior High Schools manage large numbers of students, staff, subjects and results. See how INB SCHOOL SYSTEM streamlines the entire process.",
+            "body": "Senior High Schools in Ghana manage large numbers of students, staff, subjects and results every term. INB SCHOOL SYSTEM brings all of this into one intelligent platform — from admissions and fees to attendance, grading and report cards. Administrators save hours of manual work while parents stay informed in real time.",
+            "image": "",
+            "icon": "🏫",
+            "date": "2026-07-03",
+            "views": 52
+        },
+        {
+            "id": "post2",
+            "title": "School Portal for Private Schools: How INB Helps Schools Go Digital",
+            "excerpt": "Private schools need a professional and reliable portal. Discover how INB SCHOOL SYSTEM helps them digitize operations end to end.",
+            "body": "Private schools need a professional and reliable portal to stand out and run efficiently. INB SCHOOL SYSTEM gives every private school a branded portal for administrators, teachers, parents and students — with online admissions, fee payments, results and communication built in.",
+            "image": "",
+            "icon": "🤖",
+            "date": "2026-06-29",
+            "views": 79
+        },
+        {
+            "id": "post3",
+            "title": "School Attendance System: How INB Helps Schools Track Students and Staff",
+            "excerpt": "Attendance is one of the most important records every school keeps. Learn how INB SCHOOL SYSTEM makes tracking effortless.",
+            "body": "Attendance is one of the most important records every school keeps. With INB SCHOOL SYSTEM, schools track student and staff attendance instantly using QR codes and biometrics, and parents receive automatic alerts when their child is marked absent.",
+            "image": "",
+            "icon": "✅",
+            "date": "2026-06-27",
+            "views": 247
+        },
+        {
+            "id": "ai1",
+            "title": "How Artificial Intelligence Is Transforming Schools in Ghana",
+            "excerpt": "From admissions to grading, AI is quietly reshaping how schools run. Here is what it means for your school.",
+            "body": "Artificial Intelligence is no longer science fiction — it is already powering the tools schools use every day. In INB SCHOOL SYSTEM, AI helps automate repetitive administrative work so teachers and administrators can focus on students.\n\nSmart systems can now sort admissions, flag unpaid fees, detect unusual attendance patterns and even draft report card remarks. The result is less paperwork, fewer errors and faster decisions.\n\nSchools that adopt AI early gain a real advantage: happier staff, better-informed parents and students who get the attention they deserve.",
+            "image": "",
+            "icon": "🤖",
+            "date": "2026-07-08",
+            "views": 0
+        },
+        {
+            "id": "ai2",
+            "title": "AI-Powered Personalized Learning for Every Student",
+            "excerpt": "No two learners are the same. See how AI tailors lessons, practice and feedback to each student.",
+            "body": "Every student learns at a different pace. Artificial Intelligence makes it possible to give each learner a personalized path — recommending the right practice questions, spotting weak topics and adjusting difficulty automatically.\n\nWith INB SCHOOL SYSTEM, teachers get AI-generated insights on where each student struggles, so they can step in early. Students stay motivated because the work always meets them at their level.\n\nPersonalized learning used to require a tutor for every child. AI brings that experience to the whole classroom.",
+            "image": "",
+            "icon": "🧠",
+            "date": "2026-07-06",
+            "views": 0
+        },
+        {
+            "id": "ai3",
+            "title": "Meet Your School's 24/7 AI Chat Assistant",
+            "excerpt": "Parents and students get instant answers about fees, results and events — any time of day.",
+            "body": "Parents always have questions: How much is owed? When is the next PTA meeting? What was my child's last score? An AI chat assistant answers these instantly, day or night, without tying up your front office.\n\nBuilt into INB SCHOOL SYSTEM, the assistant pulls live data from your school records to give accurate, personalized responses. It can hand over to a human whenever a question needs a personal touch.\n\nThe result is happier parents, less phone traffic and staff who can focus on the work that matters.",
+            "image": "",
+            "icon": "💬",
+            "date": "2026-07-04",
+            "views": 0
+        },
+        {
+            "id": "ai4",
+            "title": "AI Automated Grading: Save Teachers Hours Every Week",
+            "excerpt": "Objective tests, quizzes and even structured questions can be graded in seconds with AI.",
+            "body": "Marking is one of the most time-consuming parts of teaching. AI-powered grading handles objective tests, quizzes and structured answers in seconds, freeing teachers to spend time where it counts.\n\nINB SCHOOL SYSTEM records scores automatically, calculates grades using your school's grading bands and even suggests report card remarks. Teachers stay in full control and can review or override anything.\n\nLess time marking means more time teaching — and faster feedback for students.",
+            "image": "",
+            "icon": "✅",
+            "date": "2026-07-02",
+            "views": 0
+        },
+        {
+            "id": "ai5",
+            "title": "Predicting Student Success with AI Analytics",
+            "excerpt": "AI spots at-risk students early by analysing attendance, fees and performance trends.",
+            "body": "The earlier a school notices a struggling student, the more it can help. AI analytics continuously watch attendance, performance and fee patterns to flag students who may be at risk — long before it shows up on a report card.\n\nWith INB SCHOOL SYSTEM, administrators get clear dashboards and early-warning alerts, so interventions happen on time. Data that once sat in spreadsheets becomes action.\n\nAI does not replace teachers — it gives them the insight to reach every student before it is too late.",
+            "image": "",
+            "icon": "📊",
+            "date": "2026-06-30",
+            "views": 0
+        }
+    ]
+}
